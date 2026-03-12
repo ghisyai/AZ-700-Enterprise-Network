@@ -1,0 +1,31 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+tfplan
+.terraform.lock.hcl
+*.tfvars
+!*.tfvars.example
+
+# Bicep compiled
+*.json.compiled
+
+# Secrets
+*.key
+*.pem
+*.p12
+*.pfx
+p2s-root.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Azure CLI
+.azure/

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "australiaeast"
+    },
+    "environment": {
+      "value": "dev"
+    },
+    "prefix": {
+      "value": "az700"
+    },
+    "hubAddressSpace": {
+      "value": "10.0.0.0/16"
+    },
+    "spoke1AddressSpace": {
+      "value": "10.1.0.0/16"
+    },
+    "spoke2AddressSpace": {
+      "value": "10.2.0.0/16"
+    },
+    "onPremAddressSpace": {
+      "value": "10.100.0.0/24"
+    },
+    "vpnSharedKey": {
+      "reference": {
+        "keyVault": {
+          "id": "/subscriptions/YOUR_SUB_ID/resourceGroups/rg-keyvault/providers/Microsoft.KeyVault/vaults/YOUR_KV_NAME"
+        },
+        "secretName": "vpn-shared-key"
+      }
+    }
+  }
+}

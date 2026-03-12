@@ -1,0 +1,16 @@
+# Dev environment variable values
+# Copy to dev.tfvars and update values
+# DO NOT commit real secrets to git - use Azure Key Vault or env vars
+
+location              = "australiaeast"
+environment           = "dev"
+prefix                = "az700"
+log_retention_days    = 30
+firewall_sku_tier     = "Premium"
+firewall_idps_mode    = "Alert"
+vpn_gateway_sku       = "VpnGw2AZ"
+vpn_bgp_asn           = 65515
+on_prem_bgp_asn       = 65010
+on_prem_public_ip     = "203.0.113.1"  # Replace with real on-prem IP
+
+# vpn_shared_key = ""  # Set via: export TF_VAR_vpn_shared_key="your-key"
